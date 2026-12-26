@@ -33,7 +33,30 @@ See structured CSV: [`insert-and-holder-catalog.csv`](./insert-and-holder-catalo
 
 ---
 
-## 3. OEM Custom Knives, Tool Holders & Private-Label Boxes
+## 3. Direct Official Product Pages (`vpointtools.com/products/`)
+
+### Indexable & Reversible Carbide Inserts
+- **14×14×2.0 mm 30° Indexable Knives:** [14x14x2-30-indexable-knives.html](https://vpointtools.com/products/14x14x2-30-indexable-knives.html)
+- **15×15×2.5 mm 30° R150 Indexable Knives:** [15x15x2-5mm-30-r150-indexable-knives.html](https://vpointtools.com/products/15x15x2-5mm-30-r150-indexable-knives.html)
+- **15×15×2.5 mm 30° R150 4R0.5 Indexable Knives:** [15x15x2-5mm-30-r150-4r0-5-indexable-knives.html](https://vpointtools.com/products/15x15x2-5mm-30-r150-4r0-5-indexable-knives.html)
+- **12×12×1.5 mm 35° Indexable Knives:** [12x12x1-5mm-35-indexable-knives.html](https://vpointtools.com/products/12x12x1-5mm-35-indexable-knives.html)
+- **12×12×2.2 mm 35° Indexable Knives:** [12x12x2-2mm-35-indexable-knives.html](https://vpointtools.com/products/12x12x2-2mm-35-indexable-knives.html)
+- **14.3×14.3×2.0 mm 50° 2-Edge Indexable Knives:** [14-3x14-3x2-0mm-50-indexable-knives-2-edge.html](https://vpointtools.com/products/14-3x14-3x2-0mm-50-indexable-knives-2-edge.html)
+- **50×12×1.7 mm Indexable Carbide Knives:** [50x12x1-7mm-indexable-carbide-knives.html](https://vpointtools.com/products/50x12x1-7mm-indexable-carbide-knives.html)
+
+### Replaceable Insert Tool Holders & Helical Cutterheads
+- **Heavy-Duty Helical Spiral Cutterhead:** [heavy-duty-helical-spiral-cutter-head.html](https://vpointtools.com/products/heavy-duty-helical-spiral-cutter-head.html)
+- **Light-Duty Helical Spiral Cutterhead:** [light-duty-helical-spiral-cutter-head.html](https://vpointtools.com/products/light-duty-helical-spiral-cutter-head.html)
+- **King Spiral Cutterhead with Indexable Knives:** [king-spiral-cutter-head-with-indexable-knives.html](https://vpointtools.com/products/king-spiral-cutter-head-with-indexable-knives.html)
+- **CNC Tenon Insert Cutterhead:** [cnc-tenon-insert-cutter-head.html](https://vpointtools.com/products/cnc-tenon-insert-cutter-head.html)
+- **4-Flute Spoilboard Surfacing Bit (Insert Holder):** [4-flutes-spoilboard-surfacing-router-bit-with-carbide-blade.html](https://vpointtools.com/products/4-flutes-spoilboard-surfacing-router-bit-with-carbide-blade.html)
+- **3-Flute Spoilboard Surfacing Bit (Insert Holder):** [3-flute-spoilboard-surfacing-router-bits-with-inserts.html](https://vpointtools.com/products/3-flute-spoilboard-surfacing-router-bits-with-inserts.html)
+- **2+2 Carbide Insert Slab Flattening Router Bit:** [2-2-carbide-inserts-slab-flattening-router-bit.html](https://vpointtools.com/products/2-2-carbide-inserts-slab-flattening-router-bit.html)
+- **Corner Round Router Bit with Insert:** [corner-round-router-bit-with-insert.html](https://vpointtools.com/products/corner-round-router-bit-with-insert.html)
+
+---
+
+## 4. OEM Custom Knives, Tool Holders & Private-Label Boxes
 - Custom-ground inserts & pocket-matched tool holders from DXF/DWG drawing: [Custom Indexable Knives OEM & Private Label](https://vpointtools.com/custom-indexable-knives-oem-private-label/)
 - Shop-floor storage & seating checklist: [Carbide Insert Storage & Handling Guide](https://vpointtools.com/carbide-insert-storage-handling-guide/)
 - Dynamic balancing after insert rotation: [Spiral Cutterhead Balancing Checklist](https://vpointtools.com/spiral-cutterhead-balancing-after-insert-change/)
