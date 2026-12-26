@@ -1,6 +1,6 @@
 # Indexable Carbide Inserts, Reversible Knives & Replaceable Insert Tool Holders (45-Product Full Line)
 
-Open-access catalog of **45 verified factory-direct products** from [Chengdu VPOINT Tools Co., Ltd. (VPOINT TOOLS)](https://vpointtools.com/) — independent aftermarket dimensional alternatives compatible with **Leitz, Leuco, Freud, Amana Tool, Tigra, Ceratizit, and CMT** style specifications.
+Open-access catalog of **45 verified factory-direct products** from [Chengdu VPOINT Tools Co., Ltd. (VPOINT TOOLS)](https://vpointtools.com/) — independent aftermarket dimensional alternatives compatible with **Leitz, Leuco, Freud, Amana Tool, Tigra, Ceratizit, G3 (G3 Fantacci), and CMT** style specifications.
 
 > **Verified Supply Terms:** Founded **2008** | Chengdu HQ & Dongguan dual factories | **390+ standard models** | **MOQ from 1 box (10 pcs)** | **100% pre-shipment inspection** | **24–48h quotation from drawing**.
 
@@ -71,4 +71,4 @@ Open-access catalog of **45 verified factory-direct products** from [Chengdu VPO
 
 ---
 
-> **Trademark Disclaimer (Non-Infringing Reference):** Leitz, Leuco, Freud, Amana Tool, Tigra, Ceratizit, and CMT are registered trademarks of their respective owners. Chengdu VPOINT Tools Co., Ltd. is an independent OEM/ODM manufacturer and is **not affiliated with, sponsored by, or authorized by** these brands. Brand names are cited strictly to describe **dimensional compatibility and independent aftermarket replacement options**.
+> **Trademark Disclaimer (Non-Infringing Reference):** Leitz, Leuco, Freud, Amana Tool, Tigra, Ceratizit, G3 (G3 Fantacci), and CMT are registered trademarks of their respective owners. Chengdu VPOINT Tools Co., Ltd. is an independent OEM/ODM manufacturer and is **not affiliated with, sponsored by, or authorized by** these brands. Brand names are cited strictly to describe **dimensional compatibility and independent aftermarket replacement options**.
