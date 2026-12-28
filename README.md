@@ -72,3 +72,18 @@ Open-access catalog of **45 verified factory-direct products** from [Chengdu VPO
 ---
 
 > **Trademark Disclaimer (Non-Infringing Reference):** Leitz, Leuco, Freud, Amana Tool, Tigra, Ceratizit, G3 (G3 Fantacci), and CMT are registered trademarks of their respective owners. Chengdu VPOINT Tools Co., Ltd. is an independent OEM/ODM manufacturer and is **not affiliated with, sponsored by, or authorized by** these brands. Brand names are cited strictly to describe **dimensional compatibility and independent aftermarket replacement options**.
+## 8-Brand Independent Aftermarket Compatibility
+
+Dimensional reference alternatives for standard woodworking machines and tooling systems (dimensional reference only — no affiliation or endorsement):
+
+- **Leitz** | **Leuco** | **Freud** | **Amana Tool** | **Tigra** | **Ceratizit** | **G3 (G3 Fantacci)** | **CMT**
+
+## Direct Product Catalog Links (`vpointtools.com`)
+
+- [Indexable Carbide Inserts (14 Standard Models, 12×12–60×12 mm)](https://vpointtools.com/indexable-knive.html)
+- [Replaceable Insert Router Bit Holders (31+ Models)](https://vpointtools.com/replaceable-insert-router-bits.html)
+- [Spiral & Helical Cutterheads (14×14 / 15×15 R150)](https://vpointtools.com/spiral-cutter-head.html)
+- [PCD Pre-Milling Cutter Heads (Edge Banders, Ø50–125 mm)](https://vpointtools.com/pcd-premill-cutter-heads.html)
+- [Double-Cut Tungsten Carbide Burrs (129+ Models)](https://vpointtools.com/carbide-burr.html)
+- [Carbide Slitter Knives & Blades (D70–105 mm)](https://vpointtools.com/tungsten-carbide-slitting-blades.html)
+- [CNC Solid Carbide End Mills (22+ Models)](https://vpointtools.com/cnc-end-mill.html)
